@@ -19,12 +19,19 @@
         <nav class="nav-links">
           <a href="#collections">Collections</a>
           <a href="#trending">Trending</a>
+          <a href="#wishlist">Wishlist</a>
           <a href="#checkout">Checkout</a>
         </nav>
-        <button id="cart-toggle" class="cart-button">
-          Cart
-          <span id="cart-count" class="cart-count">0</span>
-        </button>
+        <div class="header-actions">
+          <button id="wishlist-toggle" class="icon-pill" type="button">
+            ❤
+            <span id="wishlist-count" class="pill-count">0</span>
+          </button>
+          <button id="cart-toggle" class="cart-button" type="button">
+            Cart
+            <span id="cart-count" class="cart-count">0</span>
+          </button>
+        </div>
       </header>
 
       <main>
@@ -71,6 +78,14 @@
             <p>Handpicked styles that shoppers love.</p>
           </div>
           <div id="trending-grid" class="products-grid"></div>
+        </section>
+
+        <section id="wishlist" class="section wishlist-section">
+          <div class="section-header">
+            <h2>Your Wishlist</h2>
+            <p>Save items you love and move them to cart when you’re ready.</p>
+          </div>
+          <div id="wishlist-grid" class="products-grid wishlist-grid"></div>
         </section>
 
         <section id="checkout" class="section checkout-section">
